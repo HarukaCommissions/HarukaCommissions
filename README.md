@@ -13,7 +13,7 @@ ${\textsf{\color{#} SLOTS OPEN!! 5 }}$
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 
@@ -34,7 +34,7 @@ ${\textsf{\color{#} text}}$
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@ ${\textsf{\color{#} Feral ocs like warrior cats}}$
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 
@@ -75,7 +75,7 @@ ${\textsf{\color{#} AND NO child x adult, animal x human, stuff like that. Nothi
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 <p align="center">
@@ -104,7 +104,7 @@ ${\textsf{\color{#} text}}$
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 <p align="center">
@@ -146,7 +146,7 @@ ${\textsf{\color{#} text}}$
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 <p align="center">
@@ -172,7 +172,7 @@ ${\textsf{\color{#} text}}$
 </p>
 
 <p align="center">
-  <img width="400" src="">
+  <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
 <p align="center">
