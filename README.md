@@ -89,7 +89,7 @@ ${\textsf{\color{#CCCCFF} PRICES!!}}$
 ${\textsf{\color{#CCCCFF} Headshot with lineart and color - one 6 dollar priced decor}}$
 </p>
 <p align="center">
-${\textsf{\color{#CCCCFF} Half body with lineart and color - one 10 - 11 dollar priced decor}}$
+${\textsf{\color{#CCCCFF} Half body with lineart and color - one 9 dollar priced decor}}$
 </p>
 <p align="center">
 ${\textsf{\color{#CCCCFF} Full body with lineart and color - 1 month of 10 dollar nitro}}$
@@ -109,7 +109,7 @@ ${\textsf{\color{#89CFF0} ADD ONS!!}}$
 ${\textsf{\color{#89CFF0} Extra person - 1 month of 10 dollar nitro}}$
 </p>
 <p align="center">
-${\textsf{\color{#89CFF0} Full detailed background - 10 - 11 dollar priced decor}}$
+${\textsf{\color{#89CFF0} Full detailed background - 9 dollar priced decor}}$
 </p>
 <p align="center">
 ${\textsf{\color{#89CFF0} Full shading - one 6 dollar priced decor}}$
