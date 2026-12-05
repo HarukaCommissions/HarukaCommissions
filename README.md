@@ -75,7 +75,7 @@ ${\textsf{\color{#} Nsfw, 18+ topics in general, anything harmful or political}}
 ${\textsf{\color{#} Tfc, hazbin or helluva, forsaken}}$
 </p>
 <p align="center">
-${\textsf{\color{#} AND NO child x adult, animal x human, stuff like that. Nothing illegal.}}$
+${\textsf{\color{#} NOTHING ILLEGAL, and no more than two characters!!}}$
 </p>
 
 <p align="center">
@@ -86,25 +86,16 @@ ${\textsf{\color{#} AND NO child x adult, animal x human, stuff like that. Nothi
 ${\textsf{\color{#} PRICES!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Headshot with lineart and color - one 6 dollar priced decor}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Half body with lineart and color - one 9 - 10 dollar priced decor}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Full body with lineart and color - 1 month of 10 dollar nitro}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
-</p>
-<p align="center">
-${\textsf{\color{#} text}}$
-</p>
-<p align="center">
-${\textsf{\color{#} text}}$
-</p>
-<p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Full reference - Two months of 10 dollar nitro}}$
 </p>
 
 <p align="center">
@@ -115,22 +106,13 @@ ${\textsf{\color{#} text}}$
 ${\textsf{\color{#} ADD ONS!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Extra person - 1 month of 10 dollar nitro}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Full detailed background - one 9 - 10 dollar priced decor}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
-</p>
-<p align="center">
-${\textsf{\color{#} text}}$
-</p>
-<p align="center">
-${\textsf{\color{#} text}}$
-</p>
-<p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Full shading - one 6 dollar priced decor}}$
 </p>
 
 <p align="center">
