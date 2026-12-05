@@ -22,19 +22,19 @@ ${\textsf{\color{#} SLOTS OPEN!! 5 }}$
 
 
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Helloo!! im currently opening commissions!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} I'm willing to do almost anything as long as its not in my wont do list!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Feel free to message me on Discord if interested!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} My discord user is wandererscanonwife }}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} I'm super patient as well!! Dont be shy!!}}$
 </p>
 
 <p align="center">
@@ -119,16 +119,16 @@ ${\textsf{\color{#} Full shading - one 6 dollar priced decor}}$
 ${\textsf{\color{#} RULES OF MINE!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Please have patience!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Some days will be hard to draw, but I WILL get your commission done!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Please don't use my art for harmful reasons, or claim it as yours.}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} And please dont run off with the sketch I send you lol.}}$
 </p>
 
 <p align="center">
@@ -139,22 +139,22 @@ ${\textsf{\color{#} text}}$
 ${\textsf{\color{#} How our commission will work!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} Firstly, youll send me the details of what you want!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} I'll determine the price by details, characters, and what you want!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} I'll send you the sketch, ask if you want changes}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} After I send the sketch is when I expect payment before I continue!!}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} This is to prevent scamming as we don't know each other, so I have every right to be cautious.}}$
 </p>
 <p align="center">
-${\textsf{\color{#} text}}$
+${\textsf{\color{#} After payment, I'll finish the art and send it your way whenever it's done!! <3}}$
 </p>
 
 <p align="center">
