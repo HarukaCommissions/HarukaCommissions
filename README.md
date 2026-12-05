@@ -99,6 +99,10 @@ ${\textsf{\color{#CCCCFF} Full reference - Two months of 10 dollar nitro}}$
 </p>
 
 <p align="center">
+${\textsf{\color{#00FFFF} Depending on the price, I may request a bundle as the payment if its the same price!!}}$
+</p>
+
+<p align="center">
   <img width="400" src="https://github.com/WanderersWife/WanderersWife/blob/b25a91cdc2827b0144efb3049d64391a84011435/tumblr_7e08af3b9a5e0c51f51dceb158b3b737_21993e2b_1280.webp">
 </p>
 
