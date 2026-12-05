@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-${\textsf{\color{#00FFFF} SLOTS OPEN!! 5 }}$
+${\textsf{\color{#00FFFF} CURRENTLY OPEN!!! DM ME ON DISCORD: wandererscanonwife }}$
 </p>
 
 <p align="center">
